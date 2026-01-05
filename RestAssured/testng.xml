@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Swagger-PetStore">
+    <test name="All Tests">
+    <classes>
+        <class name="Tests.PetTests"/>
+        <class name="Tests.StoreTests"/>
+        <class name="Tests.UserTest"/>
+    </classes>
+    </test>
+</suite>
