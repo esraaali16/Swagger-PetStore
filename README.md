@@ -11,9 +11,9 @@ tested manually using Postman, then automated using Rest Assured with Java and T
 
 ## 2. Key Features
 
-- **API Test Framework**: Built using **Rest Assured with Java** to automate RESTful API testing.
+- **API Test Framework**: Built using Rest Assured with Java to automate RESTful API testing.
 
-- **Manual + Automation Testing**: APIs were first validated manually using **Postman**, then automated using **Rest Assured**.
+- **Manual + Automation Testing**: APIs were first validated manually using Postman, then automated using Rest Assured.
 
 - **Layered Architecture**  
   Follows a clean structure with separate layers for:
