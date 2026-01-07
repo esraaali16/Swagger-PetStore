@@ -1,0 +1,19 @@
+[DEBUG] - 07-01-2026 20:22:43 [main] [org.testng.TestNG] - suiteXmlPath: "C:\Users\Administrator\IdeaProjects\Swagger-PetStore\testng.xml"
+[INFO] - 07-01-2026 20:22:44 [main] [org.testng.internal.Utils] - [TestNG] Running:
+  C:\Users\Administrator\IdeaProjects\Swagger-PetStore\testng.xml
+
+[INFO] - 07-01-2026 20:22:50 [main] [Tests.PetTests] - Pet Created
+[INFO] - 07-01-2026 20:22:51 [main] [Tests.PetTests] - Get Pet By ID
+[INFO] - 07-01-2026 20:22:53 [main] [Tests.PetTests] - Get Pet By Status
+[INFO] - 07-01-2026 20:22:54 [main] [Tests.PetTests] - An Existing Pet Updated
+[INFO] - 07-01-2026 20:22:55 [main] [Tests.PetTests] - Pet Deleted
+[INFO] - 07-01-2026 20:22:56 [main] [Tests.StoreTests] - Get Pet inventories By Status
+[INFO] - 07-01-2026 20:22:57 [main] [Tests.StoreTests] - Order Created
+[INFO] - 07-01-2026 20:22:58 [main] [Tests.StoreTests] - Get Order By ID
+[INFO] - 07-01-2026 20:22:59 [main] [Tests.StoreTests] - Order Deleted
+[INFO] - 07-01-2026 20:23:00 [main] [Tests.UserTest] - User Logged out Successfully
+[INFO] - 07-01-2026 20:23:01 [main] [Tests.UserTest] - User Logged in Successfully
+[INFO] - 07-01-2026 20:23:03 [main] [Tests.UserTest] - List Of Users Created
+[INFO] - 07-01-2026 20:23:04 [main] [Tests.UserTest] - Get User By Username
+[INFO] - 07-01-2026 20:23:05 [main] [Tests.UserTest] - User Updated
+[INFO] - 07-01-2026 20:23:05 [main] [Tests.UserTest] - User Deleted

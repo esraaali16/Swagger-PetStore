@@ -35,7 +35,7 @@ public class PetTests extends BaseTest {
                     .log().all()
                     .statusCode(200)
                     .body("id",equalTo(5))
-                    .time(lessThan(3000l));
+                .time(lessThan(3000l));
         Logs.info("Pet Created");
     }
 
